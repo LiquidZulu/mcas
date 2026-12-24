@@ -63,7 +63,7 @@
         "husky": "^9.1.7",
         "lint-staged": "^17.7.1",
         "prettier": "^3.10.3",
-        "rimraf": "^6.1.5",
+        "rimraf": "^6.1.6",
         "rollup": "^5.2.0",
         "rollup-plugin-dts": "^6.5.1",
         "rollup-plugin-node-externals": "^9.0.3",
